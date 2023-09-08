@@ -26,3 +26,9 @@ Hier zie je 8 verschillende schetsen die ik heb gemaakt om tot een ontwerp te ko
 ### Breakdown schets
 ![LARISSA-breakdownschets](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/7f472188-bb15-4790-993e-798ae371a0ba)
 
+## Site visite kaartje
+![image](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/7196b4a2-a0ba-4015-b1da-908f72e950f3)
+
+Wanneer je op de button klinkt zie je de achterkant van de kaart met een transition (dat de kaart omdraait)
+
+![image](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/07b78ede-5546-4df8-9068-6aa36a1ad952)

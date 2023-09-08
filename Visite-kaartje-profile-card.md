@@ -2,7 +2,8 @@
 Link naar site: [https://lmikkers.github.io/your-tribe-css-basics/](https://lmikkers.github.io/your-tribe-profile-card/)
 
 ## Eerst ontwerp 
-Eerste schets voor mijn visite kaartje
+Eerste schetsen voor mijn visite kaartje
+
 ![Schetsv1](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/3190c2c0-6f0a-4cc6-ab86-bac8f70c9782)
 
 ![image](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/ab32d403-3912-4434-aa3e-61f176d1b773)

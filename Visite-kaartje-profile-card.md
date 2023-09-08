@@ -11,4 +11,5 @@ Hier zie je 8 verschillende schetsen die ik heb gemaakt om tot een ontwerp te ko
 ![Schetsen8](https://github.com/Lmikkers/your-tribe-css-basics/assets/94455811/a54416b0-f0b6-4550-9054-7f7d18c3aafa) 
 
 ### Breakdown schets
-![LARISSA-breakdownschets](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/52cb395e-b6f6-40db-8bd9-d52aa9b3d157)
+![LARISSA-breakdownschets](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/7f472188-bb15-4790-993e-798ae371a0ba)
+

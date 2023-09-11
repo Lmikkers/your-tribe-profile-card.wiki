@@ -1,6 +1,10 @@
 # Your tribe profile card
 Link naar site: [https://lmikkers.github.io/your-tribe-css-basics/](https://lmikkers.github.io/your-tribe-profile-card/)
 
+## WEEK 1
+
+***
+
 ## Eerst ontwerp 
 Eerste schetsen voor mijn visite kaartje
 
@@ -33,3 +37,7 @@ Hier zie je 8 verschillende schetsen die ik heb gemaakt om tot een ontwerp te ko
 Wanneer je op de button klinkt zie je de achterkant van de kaart met een transition (dat de kaart omdraait)
 
 ![image](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/07b78ede-5546-4df8-9068-6aa36a1ad952)
+
+***
+
+## WEEK 2

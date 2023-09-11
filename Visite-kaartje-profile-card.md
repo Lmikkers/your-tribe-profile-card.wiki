@@ -1,8 +1,6 @@
 # Your tribe profile card
 Link naar site: [https://lmikkers.github.io/your-tribe-css-basics/](https://lmikkers.github.io/your-tribe-profile-card/)
 
-## WEEK 1
-
 ***
 
 ## Eerst ontwerp 
@@ -38,6 +36,3 @@ Wanneer je op de button klinkt zie je de achterkant van de kaart met een transit
 
 ![image](https://github.com/Lmikkers/your-tribe-profile-card/assets/94455811/07b78ede-5546-4df8-9068-6aa36a1ad952)
 
-***
-
-## WEEK 2
